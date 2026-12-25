@@ -1,0 +1,1 @@
+{"description":"誰でも大喜利グランプリ 本家完全移植版（v3）: 本家クライアント完成ビルド + 本家サーバーロジックの自前ホスト実装","engines":{"node":">=22.5"},"name":"oogiri-standalone-v3","private":true,"scripts":{"build":"bun run build.mjs","smoke":"node scripts/smoke-v3.mjs","start":"node server.mjs"},"type":"module","version":"3.3.0"}
